@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forward Moves | Comparison Matrix</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Specific layout configurations for uniform grid display alignment */
+        .matrix-container {
+            width: 100%;
+            overflow-x: auto;
+            border: 1px solid #e2e8f0;
+            border-radius: 1.5rem;
+            background: #ffffff;
+        }
+        .matrix-table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+            min-width: 700px;
+        }
+        .matrix-table th, .matrix-table td {
+            padding: 20px 24px;
+            border-bottom: 1px solid #e2e8f0;
+            font-size: 14px;
+        }
+        .matrix-table th {
+            background: #f8fafc;
+            font-weight: 700;
+            color: #475569;
+        }
+        .matrix-header-text {
+            font-size: 18px;
+            font-weight: 800;
+            color: #2563eb;
+        }
+        .matrix-row-label {
+            font-weight: 700;
+            color: #475569;
+            background: #f8fafc;
+            width: 200px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="disclaimer-bar">
+        <strong>Sample Disclaimer:</strong> "Forward Moves AI is currently in its community-testing phase. To protect your privacy, please remove personal contact information from your resume before uploading."
+    </div>
+
+    <nav>
+        <div class="logo">
+            <a href="index.html">
+                <span class="logo-circle">F.</span> Forward Moves
+            </a>
+        </div>
+        <button class="menu-toggle" id="mobileMenuBtn" aria-label="Toggle navigation menu"><span class="bar"></span><span class="bar"></span><span class="bar"></span></button>
+        <div class="nav-links" id="navLinksMenu">
+            <a href="../index.html">🏠 Home</a>
+            <a href="comparison.html" class="active">Comparison</a>
+            <a href="reskilling.html">Reskilling</a>
+            <a href="careers.html">National Careers</a>
+            <a href="scout.html">AI Career Scout</a>
+            <a href="resume.html">Resume Prep</a>
+            <a href="glossary.html">Glossary</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <main>
+<section class="hero-banner-section">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=2426" alt="Comparison Matrix Banner" class="hero-banner-bg">
+                <div class="hero-banner-content">
+                    <span class="hero-banner-tag" style="background-color: rgba(124, 58, 237, 0.1); color: #7c3aed; border: 1px solid rgba(124, 58, 237, 0.2);">⚠️ Calculation Grid: Work In Progress</span>
+                    <h2 class="hero-banner-title">Comparison <span>Matrix.</span></h2>
+                    <p class="hero-banner-desc">Review your selected priority opportunities side-by-side to evaluate salary indexes, skills alignment, and locations.</p>
+                </div>
+            </section>
+
+            <div class="portal-header">
+                <span>Side-By-Side Diagnostic</span>
+                <h2>Job Comparison</h2>
+                <p>Analyze target vector constraints across matching enterprise parameters.</p>
+            </div>
+
+            <div class="matrix-container">
+                <table class="matrix-table">
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>
+                                <div class="matrix-header-text">Prudential</div>
+                                <div style="color: #64748b; font-size: 13px;">AI Technical Lead</div>
+                            </th>
+                            <th>
+                                <div class="matrix-header-text">Aledade</div>
+                                <div style="color: #64748b; font-size: 13px;">Data Integration Architect</div>
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="matrix-row-label">Salary Scale</td>
+                            <td style="font-weight: 700; color: #16a34a;">$145,000 - $170,000</td>
+                            <td style="font-weight: 700; color: #16a34a;">$150,000 - $185,000</td>
+                        </tr>
+                        <tr>
+                            <td class="matrix-row-label">Location Index</td>
+                            <td>Newark, NJ (Hybrid Ready)</td>
+                            <td>Remote / New York Hub</td>
+                        </tr>
+                        <tr>
+                            <td class="matrix-row-label">Core Tech Focus</td>
+                            <td>
+                                <span class="tag-sector" style="font-size: 10px; margin-right: 4px;">Python</span>
+                                <span class="tag-sector" style="font-size: 10px;">Cloud Systems</span>
+                            </td>
+                            <td>
+                                <span class="tag-sector" style="font-size: 10px; margin-right: 4px;">RAG Pipelines</span>
+                                <span class="tag-sector" style="font-size: 10px;">LLM Finetuning</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="matrix-row-label">Action Vector</td>
+                            <td><a href="#" class="tag-hiring-focus" style="text-gradient: none; text-decoration: none;">View Site ↗</a></td>
+                            <td><a href="#" class="tag-hiring-focus" style="text-gradient: none; text-decoration: none;">View Site ↗</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navLinksMenu = document.getElementById('navLinksMenu');
+        mobileMenuBtn.addEventListener('click', () => navLinksMenu.classList.toggle('mobile-open'));
+    </script>
+</body>
+</html>

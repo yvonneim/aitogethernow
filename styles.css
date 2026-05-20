@@ -1,0 +1,623 @@
+/* ==========================================================================
+   FORWARD MOVES USA - CENTRAL PORTAL STYLESHEET
+   ========================================================================== */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #ffffff;
+    color: #0f172a;
+    line-height: 1.6;
+    padding: 0 0 60px 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- TOP NOTICE DISCLAIMER BAR --- */
+.disclaimer-bar {
+    background-color: #fffbeb;
+    border-bottom: 1px solid #fef3c7;
+    padding: 12px 20px;
+    text-align: center;
+    font-size: 13px;
+    color: #b45309;
+    line-height: 1.4;
+    position: relative;
+    z-index: 10;
+}
+
+/* --- STICKY TOP NAVIGATION BLOCK --- */
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px; /* Horizontal breathing room for your branding elements */
+    background-color: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.logo {
+    font-weight: 800;
+    font-size: 20px;
+    color: #0f172a;
+}
+
+.logo a {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-circle {
+    background: #2563eb;
+    color: #ffffff;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.nav-links {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #475569;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 8px 0;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: #2563eb;
+}
+
+.nav-links a.active {
+    color: #2563eb;
+    border-bottom-color: #2563eb;
+}
+
+/* --- RESPONSIVE HAMBURGER DESIGN MECHANICS --- */
+.menu-toggle {
+    display: none; /* Hidden completely on desktop layouts */
+    flex-direction: column;
+    justify-content: space-between;
+    width: 26px;
+    height: 18px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+.menu-toggle .bar {
+    width: 100%;
+    height: 2px;
+    background-color: #0f172a;
+    border-radius: 2px;
+    transition: all 0.2s ease;
+}
+
+/* --- HERO BANNER LAYOUTS --- */
+.hero-banner-section {
+    position: relative;
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: 2rem;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.04);
+    margin: 40px auto;
+}
+
+.hero-banner-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.08;
+}
+
+.hero-banner-content {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    padding: 0 24px;
+    max-width: 800px;
+}
+
+.hero-banner-tag {
+    display: inline-block;
+    padding: 4px 14px;
+    background-color: rgba(37, 99, 235, 0.08);
+    color: #2563eb;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.25em;
+    border-radius: 9999px;
+    margin-bottom: 8px;
+}
+
+.hero-banner-title {
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+    margin-bottom: 6px;
+    color: #0f172a;
+}
+
+.hero-banner-title span {
+    font-style: italic;
+}
+
+.hero-banner-desc {
+    font-size: 14px;
+    color: #64748b;
+    font-weight: 500;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.5;
+}
+
+/* --- COMMON PORTAL TITLE HEADERS --- */
+.portal-header {
+    margin-bottom: 40px;
+    margin-top: 20px;
+}
+
+.portal-header span {
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #2563eb;
+}
+
+.portal-header h2 {
+    font-size: 32px; /* Proportional page scale balance */
+    font-weight: 800;
+    margin: 4px 0 8px 0;
+    letter-spacing: -0.02em;
+}
+
+.portal-header p {
+    font-size: 17px;
+    color: #475569;
+}
+
+/* --- GRID LAYOUT STRUCTURES --- */
+.studio-layout {
+    display: grid;
+    grid-template-columns: 340px 1fr;
+    gap: 40px;
+}
+
+/* --- SIDEBAR LIST TABS (TYPOGRAPHY PERFECTED) --- */
+.studio-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.sidebar-btn {
+    background: transparent;
+    border: 1px solid transparent;
+    padding: 10px 16px; /* Streamlined breathing padding */
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    text-align: left;
+}
+
+.sidebar-btn span {
+    font-size: 14px; /* Scaled down from 18px to sit flawlessly with components */
+    font-weight: 600; /* Sophisticated professional weight scale */
+    color: #475569;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+.sidebar-btn:hover {
+    background: #f1f5f9;
+}
+
+.sidebar-btn.active {
+    background: #2563eb;
+    box-shadow: 0 4px 14px rgba(37, 99, 235, 0.15);
+}
+
+.sidebar-btn.active span {
+    color: #ffffff !important;
+}
+
+.btn-count {
+    font-size: 13px;
+    background: #f1f5f9;
+    color: #475569;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-weight: 700;
+}
+
+.sidebar-btn.active .btn-count {
+    background: rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+}
+
+.tab-content-panel {
+    display: none;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.tab-content-panel.active {
+    display: flex;
+}
+
+/* --- REUSABLE SYSTEM CARDS --- */
+.module-card, .company-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 24px;
+    padding: 32px;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.2s ease;
+    position: relative;
+}
+
+.module-card:hover, .company-card:hover {
+    transform: translateY(-2px);
+    border-color: #2563eb;
+    background: #fbfdff;
+    box-shadow: 0 12px 30px -10px rgba(37, 99, 235, 0.06);
+}
+
+.module-card.completed {
+    opacity: 0.45;
+    background: #f8fafc;
+    border-color: #cbd5e1;
+}
+
+.module-card.completed:hover {
+    transform: none;
+    box-shadow: none;
+    border-color: #cbd5e1;
+}
+
+.module-card.path-dimmed {
+    opacity: 0.25;
+    filter: grayscale(80%);
+}
+
+.module-card.path-highlighted {
+    border-color: #8b5cf6;
+    background: #fdfcff;
+    box-shadow: 0 10px 25px -5px rgba(139, 92, 246, 0.08);
+    transform: scale(1.005);
+}
+
+.module-icon-box, .company-icon-box {
+    width: 60px;
+    height: 60px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    flex-shrink: 0;
+}
+
+.module-info, .company-info {
+    flex-grow: 1;
+    padding-right: 20px;
+}
+
+.module-title-row, .company-title-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+}
+
+.module-title-row h4, .company-title-row h4 {
+    font-size: 22px;
+    font-weight: 800;
+    color: #2563eb;
+    letter-spacing: -0.01em;
+}
+
+.module-card.completed .module-title-row h4 {
+    color: #64748b;
+    text-decoration: line-through;
+}
+
+.module-card.path-highlighted .module-title-row h4 {
+    color: #8b5cf6;
+}
+
+.tag-vendor, .tag-sector {
+    background: #f1f5f9;
+    color: #475569;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 6px;
+    text-transform: uppercase;
+}
+
+.tag-duration {
+    background: #f8fafc;
+    color: #64748b;
+    border: 1px solid #e2e8f0;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+}
+
+.tag-recommended {
+    background: #fffbeb;
+    color: #b45309;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 6px;
+    text-transform: uppercase;
+    border: 1px solid #fef3c7;
+}
+
+.tag-path-focus, .tag-hiring-focus {
+    background: #f5f3ff;
+    color: #7c3aed;
+    border: 1px solid #ddd6fe;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+}
+
+.module-info p, .company-info p {
+    font-size: 15px;
+    color: #475569;
+    line-height: 1.6;
+}
+
+.redirect-arrow {
+    font-size: 16px;
+    color: #2563eb;
+    margin-left: 4px;
+    transition: transform 0.2s ease;
+}
+
+.company-card:hover .redirect-arrow {
+    transform: translate(2px, -2px);
+}
+
+.module-card.completed .redirect-arrow {
+    display: none;
+}
+
+.complete-toggle-btn {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 2px solid #cbd5e1;
+    background: #ffffff;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    color: transparent;
+    transition: all 0.2s ease;
+    flex-shrink: 0;
+    z-index: 20;
+}
+
+.complete-toggle-btn:hover {
+    border-color: #10b981;
+    color: #10b981;
+    background: #f0fdf4;
+}
+
+.complete-toggle-btn.checked {
+    background: #10b981;
+    border-color: #10b981;
+    color: #ffffff !important;
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.25);
+}
+
+/* --- SPECIFIC RESKILLING ADAPTER STYLES --- */
+.path-filter-container {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 1.5rem;
+    padding: 20px 24px;
+    margin-bottom: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.path-filter-info h3 {
+    font-size: 16px;
+    font-weight: 800;
+    color: #0f172a;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.path-filter-info p {
+    font-size: 13px;
+    color: #64748b;
+    margin-top: 2px;
+}
+
+.path-select-dropdown {
+    padding: 10px 16px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #334155;
+    background-color: #ffffff;
+    border: 2px solid #e2e8f0;
+    border-radius: 12px;
+    outline: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    min-width: 220px;
+}
+
+/* --- SPECIFIC NATIONAL CAREERS ADAPTER STYLES --- */
+.sector-insight-panel {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 1.5rem;
+    padding: 24px;
+    margin-bottom: 40px;
+}
+
+.sector-insight-panel h3 {
+    font-size: 16px;
+    font-weight: 800;
+    color: #0f172a;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.trend-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin-top: 14px;
+}
+
+.trend-badge-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 12px 16px;
+}
+
+.trend-badge-label {
+    font-size: 11px;
+    font-weight: 700;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+}
+
+.trend-badge-value {
+    font-size: 15px;
+    font-weight: 800;
+    color: #2563eb;
+    margin-top: 2px;
+}
+
+/* ==========================================================================
+   DYNAMIC RESPONSIVE BREAKPOINTS (MOBILE VIEW HAMBURGER COMPRESS ENGINE)
+   ========================================================================== */
+@media (max-width: 900px) {
+    nav {
+        padding: 16px 20px;
+    }
+
+    .menu-toggle {
+        display: flex; /* Reveal cell phone lines icon wrapper link button */
+    }
+
+    .nav-links {
+        display: none; /* Compress link rows on compressed browser scopes */
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #ffffff;
+        border-bottom: 1px solid #e2e8f0;
+        padding: 20px;
+        gap: 16px;
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+    }
+
+    .nav-links.mobile-open {
+        display: flex; /* Reveal drop actions via active script hooks */
+    }
+
+    .nav-links a {
+        width: 100%;
+        padding: 8px 0;
+    }
+
+    .studio-layout {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .module-card, .company-card {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+        padding: 24px;
+    }
+
+    .module-title-row, .company-title-row {
+        justify-content: center;
+    }
+
+    .complete-toggle-btn {
+        margin-top: 12px;
+    }
+}

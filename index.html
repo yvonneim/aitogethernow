@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forward Moves | Step Into Your AI-Driven Future</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #ffffff;
+            color: #0f172a;
+            line-height: 1.6;
+            padding: 0 0 80px 0;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* --- TOP GOLD DISCLAIMER NOTICE BAR --- */
+        .disclaimer-bar {
+            background-color: #fffbeb;
+            border-bottom: 1px solid #fef3c7;
+            padding: 10px 20px;
+            text-align: center;
+            font-size: 11px;
+            color: #b45309;
+            line-height: 1.4;
+        }
+        .disclaimer-bar strong {
+            color: #92400e;
+        }
+
+        /* --- NAVIGATION HEADER (THE SYSTEM CHECKLIST SEQUENCE) --- */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 0;
+            background-color: #ffffff;
+            position: relative;
+            margin-bottom: 20px;
+        }
+        .logo {
+            font-weight: 800;
+            font-size: 20px;
+            color: #0f172a;
+        }
+        .logo a {
+            text-decoration: none; 
+            color: inherit; 
+            display: flex; 
+            align-items: center; 
+            gap: 12px;
+        }
+        .logo-circle {
+            background: #2563eb;
+            color: #ffffff;
+            width: 36px;
+            height: 36px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            font-size: 16px;
+            font-weight: 800;
+        }
+        .nav-links {
+            display: flex;
+            gap: 24px;
+            align-items: center;
+        }
+        .nav-links a {
+            text-decoration: none;
+            color: #475569;
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            padding: 8px 0;
+            border-bottom: 2px solid transparent;
+            transition: all 0.2s ease;
+        }
+        .nav-links a:hover, .nav-links a.active {
+            color: #2563eb;
+        }
+        .nav-links a.active {
+            border-bottom-color: #2563eb;
+        }
+
+        .menu-toggle { display: none !important; }
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 4px;
+            cursor: pointer;
+            padding: 4px;
+            background: none;
+            border: none;
+            z-index: 100;
+        }
+        .hamburger span {
+            display: block; width: 22px; height: 2px; background-color: #0f172a;
+            border-radius: 2px; transition: all 0.2s ease;
+        }
+
+        /* --- HERO PRESENTATION SCREEN (TOP HALF) --- */
+        .hero-panel {
+            position: relative;
+            background: linear-gradient(rgba(255, 255, 255, 0.93), rgba(255, 255, 255, 0.93)), 
+                        url('https://images.unsplash.com/photo-1531538606174-0f90ff5dce83?auto=format&fit=crop&w=1200&q=80') no-repeat center center;
+            background-size: cover;
+            border-radius: 40px;
+            padding: 60px 40px 80px 40px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            border: 1px solid #f1f5f9;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.01);
+            margin-bottom: 60px;
+        }
+
+        .audio-widget {
+            display: flex;
+            align-items: center;
+            background: #ffffff;
+            border: 1px solid #f1f5f9;
+            border-radius: 100px;
+            padding: 14px 28px;
+            gap: 20px;
+            max-width: 680px;
+            width: 100%;
+            margin-bottom: 60px;
+            box-shadow: 0 10px 40px -10px rgba(15, 23, 42, 0.04);
+        }
+        .play-btn {
+            width: 42px;
+            height: 42px;
+            background: #3b82f6;
+            border: none;
+            border-radius: 50%;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            font-size: 14px;
+            box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+        }
+        .audio-track {
+            flex-grow: 1;
+            height: 5px;
+            background: #f1f5f9;
+            border-radius: 10px;
+        }
+        .time-stamp {
+            font-size: 13px;
+            color: #64748b;
+            font-family: monospace;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .widget-controls {
+            display: flex;
+            gap: 14px;
+            color: #94a3b8;
+            font-size: 14px;
+            align-items: center;
+        }
+        .speed-badge {
+            font-size: 11px;
+            font-weight: 700;
+            color: #475569;
+            border: 1px solid #e2e8f0;
+            padding: 4px 10px;
+            border-radius: 30px;
+            background: #ffffff;
+        }
+
+        .badge-tag {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.15em;
+            color: #475569;
+            text-transform: uppercase;
+            border: 1px solid #e2e8f0;
+            background: #ffffff;
+            padding: 6px 18px;
+            border-radius: 20px;
+            margin-bottom: 32px;
+        }
+        .hero-panel h1 {
+            font-size: 64px;
+            font-weight: 800;
+            color: #0f172a;
+            line-height: 1.1;
+            margin-bottom: 32px;
+            letter-spacing: -0.03em;
+        }
+        .hero-panel h1 span {
+            color: #4f46e5;
+            background: linear-gradient(to right, #2563eb, #4f46e5);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-panel p {
+            font-size: 18px;
+            color: #475569;
+            max-width: 680px;
+            margin-bottom: 48px;
+            line-height: 1.6;
+        }
+        .btn-action {
+            background: #2563eb;
+            color: #ffffff;
+            padding: 16px 36px;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 15px;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 20px rgba(37, 99, 235, 0.25);
+            transition: all 0.2s ease;
+        }
+
+        /* --- EXPLORE HUB INTERFACE SECTION (BOTTOM HALF) --- */
+        .hub-interface {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding-top: 40px;
+        }
+        .icon-banner-shield {
+            width: 60px;
+            height: 60px;
+            background: #3b82f6;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ffffff;
+            font-size: 22px;
+            box-shadow: 0 8px 24px rgba(59, 130, 246, 0.25);
+            margin-bottom: 24px;
+        }
+        .hub-interface h2 {
+            font-size: 42px;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            color: #0f172a;
+            margin-bottom: 12px;
+        }
+        .hub-interface p.subheading {
+            font-size: 17px;
+            color: #475569;
+            max-width: 600px;
+            margin-bottom: 60px;
+        }
+
+        /* --- THE 6 PILL CARD STRUCTURAL MATRIX --- */
+        .vertical-card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            width: 100%;
+            max-width: 1140px;
+        }
+        .pill-card {
+            background: #f8fafc;
+            border-radius: 32px;
+            padding: 48px 32px;
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+            border: 1px solid transparent;
+        }
+        .pill-card.warm-tint {
+            background: #fffbf7;
+        }
+        .pill-card:hover {
+            transform: translateY(-4px);
+            background: #ffffff;
+            border-color: #e2e8f0;
+            box-shadow: 0 20px 30px -10px rgba(15, 23, 42, 0.05);
+        }
+        .pill-icon-box {
+            width: 48px;
+            height: 48px;
+            background: #ffffff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.02);
+            border: 1px solid #f1f5f9;
+            margin-bottom: 32px;
+        }
+        .pill-card h3 {
+            font-size: 20px;
+            font-weight: 700;
+            color: #0f172a;
+            line-height: 1.2;
+            margin-bottom: 16px;
+        }
+        .pill-card p {
+            font-size: 14px;
+            color: #475569;
+            line-height: 1.6;
+        }
+
+        /* --- RESPONSIVE MOBILE HANDLERS --- */
+        @media (max-width: 900px) {
+            nav { padding: 16px 0; }
+            .hamburger { display: flex; }
+            .nav-links {
+                display: flex; flex-direction: column; align-items: flex-start;
+                position: fixed; top: 0; right: -100%; width: 280px; height: 100vh;
+                background: #ffffff; border-left: 1px solid #e2e8f0; padding: 100px 32px;
+                gap: 28px; z-index: 99; box-shadow: -10px 0 30px rgba(15, 23, 42, 0.04);
+                transition: right 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            }
+            .nav-links a { font-size: 16px; font-weight: 700; width: 100%; padding: 8px 0; border-bottom: none; letter-spacing: 0.03em; }
+            .menu-toggle:checked ~ .nav-links { right: 0; }
+            .menu-toggle:checked ~ .hamburger span:nth-child(1) { transform: translateY(6px) rotate(45deg); background-color: #2563eb; }
+            .menu-toggle:checked ~ .hamburger span:nth-child(2) { opacity: 0; transform: translateX(-10px); }
+            .menu-toggle:checked ~ .hamburger span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); background-color: #2563eb; }
+            
+            .hero-panel { padding: 40px 20px; }
+            .hero-panel h1 { font-size: 38px; }
+            .hub-interface h2 { font-size: 32px; }
+            .vertical-card-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="disclaimer-bar">
+        <strong>Sample Disclaimer:</strong> "Forward Moves AI is currently in its community-testing phase. To protect your privacy, please remove personal contact information (phone, home address) from your resume before uploading. Data shared during this test phase may be used to improve the underlying AI model."
+    </div>
+
+    <div class="container">        <nav>
+            <div class="logo">
+                <a href="#" style="text-decoration: none; color: inherit; display: flex; align-items: center; gap: 12px;">
+                    <span class="logo-circle">F.</span> Forward Moves
+                </a>
+            </div>
+            
+            <input type="checkbox" id="menu-toggle" class="menu-toggle" style="display: none !important;">
+            
+            <label for="menu-toggle" class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <div class="nav-links">
+                <a href="../index.html" style="color: #2563eb; font-weight: 800;">🏠 Home</a>
+                
+                <a href="comparison.html" data-page="comparison">Comparison</a>
+                <a href="reskilling.html" data-page="reskilling">Reskilling</a>
+                <a href="careers.html" data-page="careers">National Careers</a>
+                <a href="scout.html" data-page="scout">AI Career Scout</a>
+                <a href="resume.html" data-page="resume">Resume Prep</a>
+                <a href="glossary.html" data-page="glossary">Glossary</a>
+            </div>
+        </nav>
+
+        <div class="hero-panel">
+            <div class="audio-widget">
+                <button class="play-btn">▶</button>
+                <div class="time-stamp">0:00 / 0:13</div>
+                <div class="audio-track"></div>
+                <div class="widget-controls">
+                    <span class="speed-badge">1x</span>
+                    <span>🔊</span>
+                    <span>⚙️</span>
+                    <span>🔄</span>
+                </div>
+            </div>
+
+            <div class="badge-tag">Forward Moves USA</div>
+            <h1>Step Into Your<br><span>AI-Driven Future.</span></h1>
+            <p>Your bridge to a more fulfilling career. We connect your unique talents to the most exciting opportunities in the AI-driven workforce.</p>
+            <a href="#explore-section" class="btn-action">Get Started →</a>
+        </div>
+
+        <div class="hub-interface" id="explore-section">
+            
+            <div class="audio-widget">
+                <button class="play-btn">▶</button>
+                <div class="time-stamp">0:00 / 0:11</div>
+                <div class="audio-track"></div>
+                <div class="widget-controls">
+                    <span class="speed-badge">1x</span>
+                    <span>🔊</span>
+                    <span>⚙️</span>
+                    <span>🔄</span>
+                </div>
+            </div>
+
+            <div class="icon-banner-shield">🧭</div>
+            <h2>Explore What's Inside</h2>
+            <p class="subheading">Your gateway to the AI-driven workforce. Select a path to begin your journey.</p>
+
+            <div class="vertical-card-grid">
+                
+                <a href="comparison.html" class="pill-card">
+                    <div class="pill-icon-box">⚖️</div>
+                    <h3>Comparison<br>Matrix</h3>
+                    <p>Analyze differences between legacy roles and AI-augmented career vectors to optimize positioning.</p>
+                </a>
+
+                <a href="reskilling.html" class="pill-card">
+                    <div class="pill-icon-box">📖</div>
+                    <h3>Reskilling<br>Portal</h3>
+                    <p>Access curated learning modules and technical reskilling programs to master AI skills.</p>
+                </a>
+
+                <a href="careers.html" class="pill-card">
+                    <div class="pill-icon-box">📊</div>
+                    <h3>National<br>Careers</h3>
+                    <p>Track live macro employment datasets, market demand changes, and regional hiring shifts.</p>
+                </a>
+
+                <a href="scout.html" class="pill-card">
+                    <div class="pill-icon-box">🌐</div>
+                    <h3>AI Career<br>Scout</h3>
+                    <p>Ask our Gemini-powered assistant about job trends, company news, and career advice.</p>
+                </a>
+
+                <a href="resume.html" class="pill-card warm-tint">
+                    <div class="pill-icon-box">📄</div>
+                    <h3>Resume<br>Prep</h3>
+                    <p>Prepare your profile for the AI frontier. Get matched with roles that fit your skills.</p>
+                </a>
+
+                <a href="glossary.html" class="pill-card">
+                    <div class="pill-icon-box">🗂️</div>
+                    <h3>Glossary<br>System</h3>
+                    <p>Break down critical systemic infrastructure jargon, technical terminology, and architectural concepts.</p>
+                </a>
+
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>

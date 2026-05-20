@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forward Moves | Reskilling Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="disclaimer-bar">
+        <strong>Sample Disclaimer:</strong> "Forward Moves AI is currently in its community-testing phase. To protect your privacy, please remove personal contact information from your resume before uploading."
+    </div>
+
+    <nav>
+        <div class="logo">
+            <a href="index.html">
+                <span class="logo-circle">F.</span> Forward Moves
+            </a>
+        </div>
+        
+        <button class="menu-toggle" id="mobileMenuBtn" aria-label="Toggle navigation menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+
+        <div class="nav-links" id="navLinksMenu">
+            <a href="../index.html">🏠 Home</a>
+            <a href="comparison.html">Comparison</a>
+            <a href="reskilling.html" class="active">Reskilling</a>
+            <a href="careers.html">National Careers</a>
+            <a href="scout.html">AI Career Scout</a>
+            <a href="resume.html">Resume Prep</a>
+            <a href="glossary.html">Glossary</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <main>
+            <section class="hero-banner-section">
+                <img 
+                    src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80&w=2071" 
+                    alt="Resource Collective Banner Graphic Background" 
+                    class="hero-banner-bg"
+                >
+                <div class="hero-banner-content">
+                    <span class="hero-banner-tag">Resource Collective</span>
+                    <h2 class="hero-banner-title">Fuel your <span>infinite growth.</span></h2>
+                    <p class="hero-banner-desc">A curated space for continuous upskilling, AI mastery, and staying ahead of the curve.</p>
+                </div>
+            </section>
+
+            <div class="path-filter-container">
+                <div class="path-filter-info">
+                    <h3>🎯 Target Learning Path Alignment</h3>
+                    <p>Select a career pivot focus profile to reveal and isolate recommended skills curriculum.</p>
+                </div>
+                <select id="pathSelector" class="path-select-dropdown">
+                    <option value="none">🌐 Explore All Courses</option>
+                    <option value="prompt">⌨️ Prompt Architect</option>
+                    <option value="analyst">📊 AI Data Analyst</option>
+                    <option value="engineer">🤖 AI Systems Developer</option>
+                </select>
+            </div>
+
+            <div class="portal-header">
+                <span>Learning Portals</span>
+                <h2>Skill Studio</h2>
+                <p>Select a provider profile filtering mechanism to explore tailored curricula.</p>
+            </div>
+
+            <div class="studio-layout">
+                <aside class="studio-sidebar">
+                    <button class="sidebar-btn active" data-target="all">
+                        <span>✨ All Modules</span> <span class="btn-count" id="count-all">47</span>
+                    </button>
+                    <button class="sidebar-btn" data-target="google">
+                        <span>📘 Google</span> <span class="btn-count" id="count-google">6</span>
+                    </button>
+                    <button class="sidebar-btn" data-target="notebooklm">
+                        <span>📓 NotebookLM</span> <span class="btn-count" id="count-notebooklm">2</span>
+                    </button>
+                    <button class="sidebar-btn" data-target="anthropic">
+                        <span>⚡ Anthropic</span> <span class="btn-count" id="count-anthropic">13</span>
+                    </button>
+                    <button class="sidebar-btn" data-target="deeplearning">
+                        <span>🧠 DeepLearning.AI</span> <span class="btn-count" id="count-deeplearning">3</span>
+                    </button>
+                    <button class="sidebar-btn" data-target="edx">
+                        <span>🧠 edX</span> <span class="btn-count" id="count-edx">2</span>
+                    </button>
+                    <button class="sidebar-btn" data-target="lhh">
+                        <span>💼 LHH</span> <span class="btn-count" id="count-lhh">2</span>
+                    </button>
+                    <button class="sidebar-btn" data-target="linkedin">
+                        <span>🔗 LinkedIn Learning</span> <span class="btn-count" id="count-linkedin">1</span>
+                    </button>
+                    <button class="sidebar-btn" data-target="microsoft">
+                        <span>💡 Microsoft</span> <span class="btn-count" id="count-microsoft">7</span>
+                    </button>
+                    <button class="sidebar-btn" data-target="pega">
+                        <span>🏛️ Pega</span> <span class="btn-count" id="count-pega">2</span>
+                    </button>
+                    <button class="sidebar-btn" data-target="safe">
+                        <span>🛡️ SAFe</span> <span class="btn-count" id="count-safe">1</span>
+                    </button>
+                    <button class="sidebar-btn" data-target="udemy">
+                        <span>🎓 Udemy</span> <span class="btn-count" id="count-udemy">5</span>
+                    </button>
+                    <button class="sidebar-btn" data-target="verizon">
+                        <span>📈 Verizon Reskilling</span> <span class="btn-count" id="count-verizon">3</span>
+                    </button>
+                </aside>
+
+                <section class="studio-contents">
+
+                    <div class="tab-content-panel active" id="panel-google">
+                        <a href="https://www.coursera.org/learn/google-ai-for-brainstorming-and-planning" target="_blank" class="module-card" id="course-google-brainstorm" data-roles="prompt analyst engineer">
+                            <div class="module-icon-box">🧠</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>AI for Brainstorming and Planning <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">Google</span>
+                                    <span class="tag-duration">2 Hours</span>
+                                    <span class="tag-recommended">Recommended</span>
+                                </div>
+                                <p>Use AI to brainstorm concepts, build detailed timelines, and organize a clear plan for any goal.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                        <a href="https://www.coursera.org/learn/google-ai-fundamentals" target="_blank" class="module-card" id="course-google-fundamentals" data-roles="prompt analyst">
+                            <div class="module-icon-box">✨</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>AI Fundamentals <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">Google</span>
+                                    <span class="tag-duration">3 Hours</span>
+                                </div>
+                                <p>Learn essential AI concepts and practice prompting effectively inside real cloud environments.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                        <a href="https://www.coursera.org/learn/google-ai-for-research-and-insights" target="_blank" class="module-card" id="course-google-research-insights" data-roles="prompt analyst">
+                            <div class="module-icon-box">🔍</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>AI for Research and Insights <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">Google / NotebookLM</span>
+                                    <span class="tag-duration">1 Hour</span>
+                                </div>
+                                <p>Use AI as your research partner, leveraging Gemini Deep Research and NotebookLM to quickly generate summaries, gain insights, and pressure test ideas for informed decision-making.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                        <a href="https://www.coursera.org/learn/google-ai-for-writing-and-communicating" target="_blank" class="module-card" id="course-google-writing" data-roles="prompt">
+                            <div class="module-icon-box">✍️</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>AI for Writing and Communicating <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">Google</span>
+                                    <span class="tag-duration">2 Hours</span>
+                                </div>
+                                <p>Turn rough notes into clear messages, easily adapt them for different stakeholders, and practice for corporate mock presentations.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                        <a href="https://www.coursera.org/learn/google-ai-for-content-creation" target="_blank" class="module-card" id="course-google-content" data-roles="prompt">
+                            <div class="module-icon-box">🎨</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>AI for Content Creation <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">Google</span>
+                                    <span class="tag-duration">2.5 Hours</span>
+                                </div>
+                                <p>Use AI as your creative partner to generate high-quality vector images, streaming video compositions, and premium slide presentations.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                        <a href="https://www.coursera.org/learn/google-ai-for-data-analysis" target="_blank" class="module-card" id="course-google-data" data-roles="analyst">
+                            <div class="module-icon-box">📊</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>AI for Data Analysis <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">Google</span>
+                                    <span class="tag-duration">3.5 Hours</span>
+                                </div>
+                                <p>Transform unstructured data sheets into clear insights, master data clean-up skills, and create formulas with Gemini in Google Sheets.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                    </div>
+
+                    <div class="tab-content-panel" id="panel-notebooklm">
+                        <a href="https://notebooklm.google.com/" target="_blank" class="module-card" id="course-notebooklm-matrix" data-roles="prompt analyst">
+                            <div class="module-icon-box">🔍</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>NotebookLM System Grounding Matrix <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">NotebookLM</span>
+                                    <span class="tag-duration">45 Mins</span>
+                                </div>
+                                <p>Use AI as your personal research partner, leveraging Deep Research structures and NotebookLM context tokens to pressure test ideas.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                        <a href="https://www.coursera.org/learn/google-ai-for-research-and-insights" target="_blank" class="module-card" id="course-notebooklm-insights-dup" data-roles="prompt analyst">
+                            <div class="module-icon-box">🔍</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>AI for Research and Insights <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">Google / NotebookLM</span>
+                                    <span class="tag-duration">1 Hour</span>
+                                </div>
+                                <p>Use AI as your research partner, leveraging Gemini Deep Research and NotebookLM to quickly generate summaries, gain insights, and pressure test ideas.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                    </div>
+
+                    <div class="tab-content-panel" id="panel-anthropic">
+                        <a href="https://anthropic.skilljar.com/claude-code-in-action" target="_blank" class="module-card" id="course-anthropic-code" data-roles="engineer">
+                            <div class="module-icon-box">⚡</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>Claude Code in Action <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">Anthropic</span>
+                                    <span class="tag-duration">1 Hour</span>
+                                </div>
+                                <p>Deep dive into AI-assisted structural terminal engineering workflows, API routing structures, and real-world system patterns.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                        <a href="https://anthropic.skilljar.com/claude-101" target="_blank" class="module-card" id="course-anthropic-101" data-roles="prompt engineer">
+                            <div class="module-icon-box">🌱</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>Claude 101 <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">Anthropic</span>
+                                    <span class="tag-duration">1.5 Hours</span>
+                                </div>
+                                <p>Master core interaction patterns, multi-prompt constraints, sandbox configurations, and contextual behavior variables with the Claude family.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                        <a href="https://anthropic.skilljar.com/ai-fluency-framework-foundations" target="_blank" class="module-card" id="course-anthropic-foundations" data-roles="prompt analyst engineer">
+                            <div class="module-icon-box">🧠</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>AI Fluency: Foundations <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">Anthropic</span>
+                                    <span class="tag-duration">2 Hours</span>
+                                </div>
+                                <p>Explore core foundational technical terminologies, prompt system architectures, safety alignment vectors, and key enterprise AI mental models.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                        <a href="https://anthropic.skilljar.com/teaching-ai-fluency" target="_blank" class="module-card" id="course-anthropic-teaching" data-roles="prompt">
+                            <div class="module-icon-box">💼</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>Teaching AI Fluency <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">Anthropic</span>
+                                    <span class="tag-duration">2 Hours</span>
+                                </div>
+                                <p>Advanced tactical instructional designs and execution methods for training operational staff layers in structural generative tool integration.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                        <a href="https://anthropic.skilljar.com/ai-fluency-for-educators" target="_blank" class="module-card" id="course-anthropic-educators" data-roles="prompt">
+                            <div class="module-icon-box">📚</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>AI Fluency for Educators <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">Anthropic</span>
+                                    <span class="tag-duration">2.5 Hours</span>
+                                </div>
+                                <p>Custom methodology designs and workspace orchestration workflows cleanly tailored for modern academic and high-growth educational settings.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                        <a href="https://anthropic.skilljar.com/ai-fluency-for-students" target="_blank" class="module-card" id="course-anthropic-students" data-roles="prompt">
+                            <div class="module-icon-box">🎒</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>AI Fluency for Students <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">Anthropic</span>
+                                    <span class="tag-duration">1.5 Hours</span>
+                                </div>
+                                <p>Harness cognitive augmentation models and analytical frameworks responsibly to scale individual learning speed and deep research tracking.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                        <a href="https://anthropic.skilljar.com/ai-fluency-for-nonprofits" target="_blank" class="module-card" id="course-anthropic-nonprofits" data-roles="prompt">
+                            <div class="module-icon-box">🤝</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>AI Fluency for Nonprofits <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">Anthropic</span>
+                                    <span class="tag-duration">2 Hours</span>
+                                </div>
+                                <p>Accelerate grassroots social impact models, campaign execution pipelines, grant matching synthesis algorithms, and thoughtful mission engineering.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                        <a href="https://anthropic.skilljar.com/claude-with-the-anthropic-api" target="_blank" class="module-card" id="course-anthropic-api" data-roles="engineer">
+                            <div class="module-icon-box">🔗</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>Claude API Integration Frameworks <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">Anthropic</span>
+                                    <span class="tag-duration">4 Hours</span>
+                                    <span class="tag-recommended">Recommended</span>
+                                </div>
+                                <p>Leverage Claude's massive context length windows, structured system prompts, and tool calling blocks to analyze massive production data streams.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                        <a href="https://anthropic.skilljar.com/introduction-to-model-context-protocol" target="_blank" class="module-card" id="course-anthropic-mcp-intro" data-roles="engineer">
+                            <div class="module-icon-box">🔗</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>Intro to Model Context Protocol <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">Anthropic</span>
+                                    <span class="tag-duration">1 Hour</span>
+                                </div>
+                                <p>Standard protocol for structured data integration and exchange setups across model endpoints.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                        <a href="https://anthropic.skilljar.com/model-context-protocol-advanced-topics" target="_blank" class="module-card" id="course-anthropic-mcp-adv" data-roles="engineer">
+                            <div class="module-icon-box">🚀</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>MCP: Advanced Topics <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">Anthropic</span>
+                                    <span class="tag-duration">2.5 Hours</span>
+                                </div>
+                                <p>Deep-dive into Model Context Protocol architecture, token passing constraints, and custom engine patterns.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                        <a href="https://anthropic.skilljar.com/claude-in-amazon-bedrock" target="_blank" class="module-card" id="course-anthropic-bedrock" data-roles="engineer">
+                            <div class="module-icon-box">☁️</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>Claude with Amazon Bedrock <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">Anthropic</span>
+                                    <span class="tag-duration">3 Hours</span>
+                                </div>
+                                <p>Deploying Claude models securely within scalable Amazon web cloud partitions and corporate infrastructure configurations.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                        <a href="https://anthropic.skilljar.com/claude-with-google-vertex" target="_blank" class="module-card" id="course-anthropic-vertex" data-roles="engineer">
+                            <div class="module-icon-box">🌐</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>Claude with Vertex AI <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">Anthropic</span>
+                                    <span class="tag-duration">3 Hours</span>
+                                </div>
+                                <p>Integrating Claude into Google Cloud Platform architectures and native cloud pipeline environments.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                        <a href="https://anthropic.skilljar.com/introduction-to-agent-skills" class="module-card" id="course-anthropic-agents" data-roles="engineer">
+                            <div class="module-icon-box">🤖</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>Intro to Agent Skills <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">Anthropic</span>
+                                    <span class="tag-duration">2 Hours</span>
+                                </div>
+                                <p>Foundations for building autonomous software agents, action space triggers, tool parameters, and execution pipelines.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                    </div>
+
+                    <div class="tab-content-panel" id="panel-deeplearning">
+                        <a href="https://www.deeplearning.ai/courses/ai-for-everyone/" target="_blank" class="module-card" id="course-deeplearning-everyone" data-roles="prompt analyst engineer">
+                            <div class="module-icon-box">🧠</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>AI For Everyone <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">DeepLearning.AI</span>
+                                    <span class="tag-duration">6 Hours</span>
+                                </div>
+                                <p>A non-technical introduction to AI concepts, corporate implementation cycles, data strategies, and their structural impact on business and society.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                        <a href="https://learn.deeplearning.ai/" target="_blank" class="module-card" id="course-deeplearning-short" data-roles="analyst engineer">
+                            <div class="module-icon-box">⚡</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>Short Courses <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">DeepLearning.AI</span>
+                                    <span class="tag-duration">1 Hour Each</span>
+                                </div>
+                                <p>Free, bite-sized targeted technical courses on the latest structural AI tools and frameworks including LLMs, RAG deployment, and agent orchestration.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                        <a href="https://learn.deeplearning.ai/courses/ai-agentic-design-patterns-with-autogen/" target="_blank" class="module-card" id="course-deeplearning-agentic" data-roles="engineer">
+                            <div class="module-icon-box">🏗️</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>AI Agentic Design Patterns <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">DeepLearning.AI</span>
+                                    <span class="tag-duration">2.5 Hours</span>
+                                    <span class="tag-recommended">Recommended</span>
+                                </div>
+                                <p>Deep dive into multi-agent design patterns, automated execution loops, reflection guardrails, supervisor controls, and algorithmic data pipelines.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                    </div>
+
+                    <div class="tab-content-panel" id="panel-edx">
+                        <a href="https://learning.edx.org/course/course-v1:AI+llmops3x+1T2024/home" target="_blank" class="module-card" id="course-edx-llmops" data-roles="engineer">
+                            <div class="module-icon-box">🧠</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>LLM Ops <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">edX</span>
+                                    <span class="tag-duration">12 Hours</span>
+                                </div>
+                                <p>Master baseline Large Language Model operations, continuous testing loops, infrastructure pipeline optimization, prompt metrics, and model management.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                        <a href="https://enterprise.edx.org/verizon-skill-forward/search" target="_blank" class="module-card" id="course-edx-forward" data-roles="prompt analyst engineer">
+                            <div class="module-icon-box">☀️</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>Skill Forward <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">edX</span>
+                                    <span class="tag-duration">Multi-Week</span>
+                                    <span class="tag-recommended">Recommended</span>
+                                </div>
+                                <p>Exclusive, comprehensive career reskilling pathways and tech cert preparations curated specifically for high-growth technical alumni tracking.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                    </div>
+
+                    <div class="tab-content-panel" id="panel-lhh">
+                        <a href="https://www.lhh.com/en-us" target="_blank" class="module-card" id="course-lhh-transition" data-roles="prompt analyst engineer">
+                            <div class="module-icon-box">💼</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>Career Transition <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">LHH</span>
+                                    <span class="tag-duration">Full Program</span>
+                                </div>
+                                <p>Lee Hecht Harrison professional coaching structures, talent mapping pipelines, outplacement diagnostics, and technical transition support services.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                        <a href="https://www.lhh.com/en-us/individuals/" target="_blank" class="module-card" id="course-lhh-presence" data-roles="prompt analyst engineer">
+                            <div class="module-icon-box">📝</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>Presence Guide <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">LHH</span>
+                                    <span class="tag-duration">3 Hours</span>
+                                    <span class="tag-recommended">Recommended</span>
+                                </div>
+                                <p>Optimizing your end-to-end digital portfolio presence, modern interview frameworks, resume optimization models, and placement mechanics for the automated hiring era.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                    </div>
+
+                    <div class="tab-content-panel" id="panel-linkedin">
+                        <a href="https://www.linkedin.com/learning-login/continue?account=67698794&forceAccount=false&authUUID=q95hhwNFS%2BWFOWMQt%2BnDKg%3D%3D&redirect=https%3A%2F%2Fwww.linkedin.com%2Flearning%2F%3Fu%3D67698794" target="_blank" class="module-card" id="course-linkedin-portal" data-roles="prompt analyst engineer">
+                            <div class="module-icon-box">🔗</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>LinkedIn Learning Corporate AI Suite <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">LinkedIn Learning</span>
+                                    <span class="tag-duration">Self-Paced</span>
+                                    <span class="tag-recommended">Recommended</span>
+                                </div>
+                                <p>Access the unified LinkedIn Learning enterprise academy environment. Explore full upskilling certification pathways, software agility tracks, and professional generative workflow management frameworks.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                    </div>
+
+                    <div class="tab-content-panel" id="panel-microsoft">
+                        <a href="https://learn.microsoft.com/en-us/shows/generative-ai-for-beginners/introduction-to-generative-ai-and-llms-generative-ai-for-beginners" target="_blank" class="module-card" id="course-ms-ep1" data-roles="prompt analyst engineer">
+                            <div class="module-icon-box">💡</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>Episode 1: Intro to Gen AI <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">Microsoft</span>
+                                    <span class="tag-duration">30 Mins</span>
+                                </div>
+                                <p>Foundational conceptual introduction to modern Generative AI mechanics, neural layers, token rules, and large text transformers.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                        <a href="https://learn.microsoft.com/en-us/shows/generative-ai-for-beginners/exploring-and-comparing-different-llms-generative-ai-for-beginners" target="_blank" class="module-card" id="course-ms-ep2" data-roles="prompt analyst engineer">
+                            <div class="module-icon-box">🔬</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>Episode 2: Exploring LLMs <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">Microsoft</span>
+                                    <span class="tag-duration">40 Mins</span>
+                                </div>
+                                <p>Deep comparative mapping of context size arrays, model fine-tuning properties, parameters, and enterprise application architectures.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                        <a href="https://learn.microsoft.com/en-us/shows/generative-ai-for-beginners/using-generative-ai-responsibly-generative-ai-for-beginners" target="_blank" class="module-card" id="course-ms-ep3" data-roles="prompt analyst engineer">
+                            <div class="module-icon-box">⚖️</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>Episode 3: Responsible AI <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">Microsoft</span>
+                                    <span class="tag-duration">45 Mins</span>
+                                </div>
+                                <p>Strategic safety compliance frameworks, ethical guardrails, toxicity filtering patterns, and bias detection loops inside production data engineering systems.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                        <a href="https://learn.microsoft.com/en-us/shows/generative-ai-for-beginners/understanding-prompt-engineering-fundamentals-generative-ai-for-beginners" target="_blank" class="module-card" id="course-ms-ep4" data-roles="prompt engineer">
+                            <div class="module-icon-box">⌨️</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>Episode 4: Prompt Engineering <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">Microsoft</span>
+                                    <span class="tag-duration">50 Mins</span>
+                                </div>
+                                <p>Master direct context specification controls, zero-shot/few-shot structural engineering variations, and precise instructional template formatting logic.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                        <a href="https://learn.microsoft.com/en-us/shows/generative-ai-for-beginners/creating-advanced-prompts-generative-ai-for-beginners" target="_blank" class="module-card" id="course-ms-ep5" data-roles="prompt engineer">
+                            <div class="module-icon-box">🚀</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>Episode 5: Advanced Prompts <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">Microsoft</span>
+                                    <span class="tag-duration">1 Hour</span>
+                                </div>
+                                <p>Deploy complex pipeline patterns including tree-of-thought sequencing, algorithmic variable parsing, and model reflection guardrails.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                        <a href="https://learn.microsoft.com/en-us/shows/generative-ai-for-beginners/building-text-generation-applications-generative-ai-for-beginners" target="_blank" class="module-card" id="course-ms-ep6" data-roles="prompt engineer">
+                            <div class="module-icon-box">📝</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>Episode 6: Text Generation <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">Microsoft</span>
+                                    <span class="tag-duration">1 Hour</span>
+                                </div>
+                                <p>Programmatically call text endpoints to generate structured file output documents, legal syntheses, and enterprise briefings at scale.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                        <a href="https://learn.microsoft.com/en-us/shows/generative-ai-for-beginners/building-chat-applications-generative-ai-for-beginners" target="_blank" class="module-card" id="course-ms-ep7" data-roles="prompt engineer">
+                            <div class="module-icon-box">💬</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>Episode 7: Chat Apps <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">Microsoft</span>
+                                    <span class="tag-duration">1.5 Hours</span>
+                                </div>
+                                <p>Architecture guide for building stateful custom text chat engines, session memory handling loops, and context data parsing pipelines from scratch.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                    </div>
+
+                    <div class="tab-content-panel" id="panel-pega">
+                        <a href="https://academy.pega.com/" target="_blank" class="module-card" id="course-pega-hub" data-roles="analyst engineer">
+                            <div class="module-icon-box">🏛️</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>Pega Academy <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">Pega</span>
+                                    <span class="tag-duration">Self-Paced</span>
+                                </div>
+                                <p>Comprehensive enterprise automation repository, operational workflow logic designs, and technical infrastructure certification tracks.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                        <a href="https://academy.pega.com/mission/pega-process-ai-essentials/v7" target="_blank" class="module-card" id="course-pega-essentials" data-roles="analyst engineer">
+                            <div class="module-icon-box">🤖</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>Pega Process AI Essentials <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">Pega</span>
+                                    <span class="tag-duration">4 Hours</span>
+                                </div>
+                                <p>Integrating predictive processing layers and historical dataset algorithms cleanly into low-code real-time production logic systems.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                    </div>
+
+                    <div class="tab-content-panel" id="panel-safe">
+                        <a href="https://connect.scaledagile.com/login" target="_blank" class="module-card" id="course-safe-portal" data-roles="prompt engineer">
+                            <div class="module-icon-box">🛡️</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>SAFe Agile Engineering Framework <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">SAFe</span>
+                                    <span class="tag-duration">2 Days</span>
+                                </div>
+                                <p>Govern enterprise lean portfolio architectures and cross-functional continuous release pipelines using automated agile tool tracking metrics.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                    </div>
+
+                    <div class="tab-content-panel" id="panel-udemy">
+                        <a href="https://verizonreskilling.udemy.com/course/ai-leader-the-ultimate-generative-ai-leader-cert-training/" target="_blank" class="module-card" id="course-udemy-leader" data-roles="prompt analyst engineer">
+                            <div class="module-icon-box">🎓</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>AI Leader Cert <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">Udemy</span>
+                                    <span class="tag-duration">4.5 Hours</span>
+                                </div>
+                                <p>Strategic enterprise leadership alignment paths, structural AI capability maturity index validation, and project risk management blueprints.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                        <a href="https://verizonreskilling.udemy.com/course/ai-audit-certification-mastercalss/" target="_blank" class="module-card" id="course-udemy-audit" data-roles="prompt analyst engineer">
+                            <div class="module-icon-box">🛡️</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>AI Auditing <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">Udemy</span>
+                                    <span class="tag-duration">3.5 Hours</span>
+                                </div>
+                                <p>Continuous model evaluation logic, bias detection audits, compliance scanning structures, and end-to-end framework accountability loops.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                        <a href="https://verizonreskilling.udemy.com/course/ai-governance-professional-aigp-2025/" target="_blank" class="module-card" id="course-udemy-gov" data-roles="prompt analyst engineer">
+                            <div class="module-icon-box">🔒</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>AI Governance <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">Udemy</span>
+                                    <span class="tag-duration">5 Hours</span>
+                                </div>
+                                <p>Risk mitigation portfolios and parameter controls designed to protect structural enterprise security vectors during massive model deployment cycles.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                        <a href="https://verizonreskilling.udemy.com/course/google-cloud-generative-ai-leader-3-mock-generative-ai-leader-exams/" target="_blank" class="module-card" id="course-udemy-mock" data-roles="prompt analyst engineer">
+                            <div class="module-icon-box">📊</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>AI Mock Exam <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">Udemy</span>
+                                    <span class="tag-duration">3 Practice Exams</span>
+                                </div>
+                                <p>Full comprehensive technical assessment simulations, system architecture diagnostic exams, and performance evaluation tracks for official engineering certifications.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                        <a href="https://www.udemy.com/courses/search/?src=ukw&q=ai+ethics" target="_blank" class="module-card" id="course-udemy-ethics" data-roles="prompt analyst engineer">
+                            <div class="module-icon-box">⚖️</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>AI Ethics & Governance <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">Udemy</span>
+                                    <span class="tag-duration">2.5 Hours</span>
+                                </div>
+                                <p>Deep dive into model transparency criteria, user data alignment models, social impact indicators, and compliance testing methodologies.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                    </div>
+
+                    <div class="tab-content-panel" id="panel-verizon">
+                        <a href="https://www.verizon.com/about/responsibility/human-prosperity/reskilling-program" target="_blank" class="module-card" id="course-verizon-portal" data-roles="prompt analyst engineer">
+                            <div class="module-icon-box">📈</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>Verizon Strategic Reskilling Portal <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">Verizon Reskilling</span>
+                                    <span class="tag-duration">Career Path</span>
+                                    <span class="tag-recommended">Recommended</span>
+                                </div>
+                                <p>Direct corporate deployment training pipeline tailored to transition traditional communication personnel into high-demand cloud operations positions.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                        <a href="https://verizonreskilling.udemy.com/course/ai-leader-the-ultimate-generative-ai-leader-cert-training/" target="_blank" class="module-card" id="course-verizon-udemy" data-roles="prompt analyst engineer">
+                            <div class="module-icon-box">🎓</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>Udemy - AI Leader Cert <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">Udemy via Verizon Access</span>
+                                    <span class="tag-duration">4.5 Hours</span>
+                                </div>
+                                <p>Generative AI strategic execution paths, metrics validation, and model oversight blueprints provided via exclusive corporate portal access channels.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                        <a href="https://enterprise.edx.org/verizon-skill-forward/search" target="_blank" class="module-card" id="course-verizon-edx" data-roles="prompt analyst engineer">
+                            <div class="module-icon-box">☀️</div>
+                            <div class="module-info">
+                                <div class="module-title-row">
+                                    <h4>edX - Skill Forward <span class="redirect-arrow">↗</span></h4>
+                                    <span class="tag-vendor">edX via Verizon Access</span>
+                                    <span class="tag-duration">Multi-Week</span>
+                                </div>
+                                <p>Exclusive career path tracks, custom tech cert training pipelines, and micro-credential configurations optimized for active corporate personnel.</p>
+                            </div>
+                            <button class="complete-toggle-btn" title="Mark as Completed">✓</button>
+                        </a>
+                    </div>
+
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        const sidebarButtons = document.querySelectorAll('.sidebar-btn');
+        const contentPanels = document.querySelectorAll('.tab-content-panel');
+        const completeButtons = document.querySelectorAll('.complete-toggle-btn');
+        const pathSelector = document.getElementById('pathSelector');
+        const allModuleCards = document.querySelectorAll('.module-card');
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navLinksMenu = document.getElementById('navLinksMenu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            navLinksMenu.classList.toggle('mobile-open');
+        });
+
+        document.addEventListener("DOMContentLoaded", () => {
+            const completedCourses = JSON.parse(localStorage.getItem("completedCourses") || "[]");
+            completedCourses.forEach(courseId => {
+                const card = document.getElementById(courseId);
+                if (card) {
+                    card.classList.add("completed");
+                    const btn = card.querySelector(".complete-toggle-btn");
+                    if (btn) btn.classList.add("checked");
+                }
+            });
+            calculateCounters();
+        });
+
+        pathSelector.addEventListener('change', () => {
+            const chosenRole = pathSelector.value;
+            document.querySelectorAll('.tag-path-focus').forEach(tag => tag.remove());
+
+            if (chosenRole === 'none') {
+                allModuleCards.forEach(card => {
+                    card.classList.remove('path-dimmed', 'path-highlighted');
+                });
+                return;
+            }
+
+            allModuleCards.forEach(card => {
+                const rolesString = card.getAttribute('data-roles') || '';
+                if (rolesString.includes(chosenRole)) {
+                    card.classList.remove('path-dimmed');
+                    card.classList.add('path-highlighted');
+                    const titleRow = card.querySelector('.module-title-row');
+                    if (titleRow) {
+                        const focusTag = document.createElement('span');
+                        focusTag.className = 'tag-path-focus';
+                        focusTag.innerText = '🎯 Core Skill Requirement';
+                        titleRow.appendChild(focusTag);
+                    }
+                } else {
+                    card.classList.remove('path-highlighted');
+                    card.classList.add('path-dimmed');
+                }
+            });
+        });
+
+        completeButtons.forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+                
+                const card = btn.closest('.module-card');
+                const courseId = card.id;
+                let completedCourses = JSON.parse(localStorage.getItem("completedCourses") || "[]");
+                
+                if (btn.classList.contains('checked')) {
+                    btn.classList.remove('checked');
+                    card.classList.remove('completed');
+                    completedCourses = completedCourses.filter(id => id !== courseId);
+                } else {
+                    btn.classList.add('checked');
+                    card.classList.add('completed');
+                    if (!completedCourses.includes(courseId)) completedCourses.push(courseId);
+                }
+                
+                localStorage.setItem("completedCourses", JSON.stringify(completedCourses));
+            });
+        });
+
+        function calculateCounters() {
+            const sidebarBtnMap = {
+                'google': 'count-google',
+                'notebooklm': 'count-notebooklm',
+                'anthropic': 'count-anthropic',
+                'deeplearning': 'count-deeplearning',
+                'edx': 'count-edx',
+                'lhh': 'count-lhh',
+                'linkedin': 'count-linkedin',
+                'microsoft': 'count-microsoft',
+                'pega': 'count-pega',
+                'safe': 'count-safe',
+                'udemy': 'count-udemy',
+                'verizon': 'count-verizon'
+            };
+
+            let grandTotal = 0;
+
+            Object.keys(sidebarBtnMap).forEach(key => {
+                const panel = document.getElementById('panel-' + key);
+                const badge = document.getElementById(sidebarBtnMap[key]);
+                if (panel && badge) {
+                    const cardCount = panel.querySelectorAll('.module-card').length;
+                    badge.innerText = cardCount;
+                    grandTotal += cardCount;
+                }
+            });
+
+            const allBadge = document.getElementById('count-all');
+            if (allBadge) allBadge.innerText = grandTotal;
+        }
+
+        sidebarButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                sidebarButtons.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const targetVendor = btn.getAttribute('data-target');
+
+                contentPanels.forEach(panel => {
+                    const panelId = panel.id.replace('panel-', '');
+
+                    if (targetVendor === 'all') {
+                        panel.style.display = 'flex';
+                    } else if (panelId === targetVendor) {
+                        panel.style.display = 'flex';
+                    } else {
+                        panel.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        document.querySelector('[data-target="all"]').click();
+    </script>
+</body>
+</html>

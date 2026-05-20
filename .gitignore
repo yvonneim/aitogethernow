@@ -1,0 +1,38 @@
+Ini, TOML
+# =====================================================================
+# FORWARD MOVES - MASTER GIT SHIELD (.gitignore)
+# =====================================================================
+
+# 1. Private Environment Credentials (CRITICAL SECURITY)
+.env
+.env.local
+.env.*.local
+
+# 2. Python Virtual Environments & Sandboxes
+venv/
+.venv/
+env/
+ENV/
+bin/
+lib/
+include/
+pyvenv.cfg
+
+# 3. Python Compiler Caches
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# 4. Jupyter Notebook Autosave Caches
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# 5. Firebase Hosting Metadata & Logs
+.firebase/
+firebase-debug.log
+ui-debug.log
+pc-debug.log
+
+# 6. Operating System System Clutter
+.DS_Store
+Thumbs.db

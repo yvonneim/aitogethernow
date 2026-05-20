@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forward Moves | AI Career Scout</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Specific Chat Interface overrides to keep things clean */
+        .chat-frame {
+            max-width: 800px;
+            margin: 0 auto;
+            border: 1px solid #e2e8f0;
+            border-radius: 2rem;
+            background: #f8fafc;
+            display: flex;
+            flex-direction: column;
+            height: 500px;
+            overflow: hidden;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.04);
+        }
+        .chat-messages {
+            flex-grow: 1;
+            padding: 24px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .chat-bubble {
+            max-width: 80%;
+            padding: 16px 20px;
+            border-radius: 1.5rem;
+            font-size: 15px;
+            line-height: 1.5;
+        }
+        .bubble-scout {
+            background: #ffffff;
+            color: #0f172a;
+            align-self: flex-start;
+            border: 1px solid #e2e8f0;
+            border-bottom-left-radius: 4px;
+        }
+        .bubble-user {
+            background: #2563eb;
+            color: #ffffff;
+            align-self: flex-end;
+            border-bottom-right-radius: 4px;
+        }
+        .chat-input-area {
+            padding: 16px 24px;
+            background: #ffffff;
+            border-top: 1px solid #e2e8f0;
+            display: flex;
+            gap: 12px;
+        }
+        .chat-input {
+            flex-grow: 1;
+            padding: 12px 16px;
+            border: 2px solid #e2e8f0;
+            border-radius: 12px;
+            font-size: 14px;
+            outline: none;
+        }
+        .chat-input:focus {
+            border-color: #2563eb;
+        }
+        .chat-submit {
+            background: #2563eb;
+            color: #ffffff;
+            border: none;
+            padding: 0 24px;
+            border-radius: 12px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+        .chat-submit:hover {
+            background: #1d4ed8;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="disclaimer-bar">
+        <strong>Sample Disclaimer:</strong> "Forward Moves AI is currently in its community-testing phase. To protect your privacy, please remove personal contact information from your resume before uploading."
+    </div>
+
+    <nav>
+        <div class="logo">
+            <a href="index.html">
+                <span class="logo-circle">F.</span> Forward Moves
+            </a>
+        </div>
+        <button class="menu-toggle" id="mobileMenuBtn" aria-label="Toggle navigation menu"><span class="bar"></span><span class="bar"></span><span class="bar"></span></button>
+        <div class="nav-links" id="navLinksMenu">
+            <a href="../index.html">🏠 Home</a>
+            <a href="comparison.html">Comparison</a>
+            <a href="reskilling.html">Reskilling</a>
+            <a href="careers.html">National Careers</a>
+            <a href="scout.html" class="active">AI Career Scout</a>
+            <a href="resume.html">Resume Prep</a>
+            <a href="glossary.html">Glossary</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <main>
+<section class="hero-banner-section">
+                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=2070" alt="Scout Banner" class="hero-banner-bg">
+                <div class="hero-banner-content">
+                    <span class="hero-banner-tag" style="background-color: rgba(124, 58, 237, 0.1); color: #7c3aed; border: 1px solid rgba(124, 58, 237, 0.2);">⚠️ Engine: Work In Progress</span>
+                    <h2 class="hero-banner-title">AI Career <span>Scout.</span></h2>
+                    <p class="hero-banner-desc">Ask our Gemini-powered assistant about job trends, company information, and tactical resume advice.</p>
+                </div>
+            </section>
+
+            <div class="portal-header">
+                <span>Interactive Chat</span>
+                <h2>Consult the Scout</h2>
+                <p>Real-time automated market intelligence tailored to your career goals.</p>
+            </div>
+
+            <div class="chat-frame">
+                <div class="chat-messages">
+                    <div class="chat-bubble bubble-scout">
+                        Hello! I'm your AI Career Scout, powered by Gemini and live Google Search grounding. I can help parse target company metrics, track role velocity, or offer tactical pivot advice. What is on your mind today?
+                    </div>
+                    <div class="chat-bubble bubble-user">
+                        What kind of skills are tech companies in healthcare looking for right now?
+                    </div>
+                    <div class="chat-bubble bubble-scout">
+                        Based on recent real-time data from companies like Aledade and Formation Bio, healthcare infrastructure innovators are heavily prioritizing <strong>Python data engineering</strong>, <strong>Value-Based Care modeling</strong>, and safe implementation pipelines for conversational LLM agents.
+                    </div>
+                </div>
+                <div class="chat-input-area">
+                    <input type="text" class="chat-input" placeholder="Ask about job trends, companies, or career advice...">
+                    <button class="chat-submit">Send</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navLinksMenu = document.getElementById('navLinksMenu');
+        mobileMenuBtn.addEventListener('click', () => navLinksMenu.classList.toggle('mobile-open'));
+    </script>
+</body>
+</html>

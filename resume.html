@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forward Moves | Resume Prep</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .privacy-box {
+            background: #fffbeb;
+            border: 1px solid #fef3c7;
+            border-radius: 1.5rem;
+            padding: 24px;
+            height: 100%;
+        }
+        .privacy-title {
+            font-size: 16px;
+            font-weight: 800;
+            color: #b45309;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .privacy-list {
+            list-style: none;
+            font-size: 14px;
+            color: #78350f;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .privacy-list li::before {
+            content: "✓ ";
+            color: #d97706;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="disclaimer-bar">
+        <strong>Sample Disclaimer:</strong> "Forward Moves AI is currently in its community-testing phase. To protect your privacy, please remove personal contact information from your resume before uploading."
+    </div>
+
+    <nav>
+        <div class="logo">
+            <a href="index.html">
+                <span class="logo-circle">F.</span> Forward Moves
+            </a>
+        </div>
+        <button class="menu-toggle" id="mobileMenuBtn" aria-label="Toggle navigation menu"><span class="bar"></span><span class="bar"></span><span class="bar"></span></button>
+        <div class="nav-links" id="navLinksMenu">
+            <a href="../index.html">🏠 Home</a>
+            <a href="comparison.html">Comparison</a>
+            <a href="reskilling.html">Reskilling</a>
+            <a href="careers.html">National Careers</a>
+            <a href="scout.html">AI Career Scout</a>
+            <a href="resume.html" class="active">Resume Prep</a>
+            <a href="glossary.html">Glossary</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <main>
+<section class="hero-banner-section">
+                <img src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&q=80&w=2070" alt="Resume Banner" class="hero-banner-bg">
+                <div class="hero-banner-content">
+                    <span class="hero-banner-tag" style="background-color: rgba(124, 58, 237, 0.1); color: #7c3aed; border: 1px solid rgba(124, 58, 237, 0.2);">⚠️ Processing Engine: Work In Progress</span>
+                    <h2 class="hero-banner-title">Resume <span>Prep.</span></h2>
+                    <p class="hero-banner-desc">Anonymize and process your professional trajectory to map against current technical openings.</p>
+                </div>
+            </section>
+
+            <div class="portal-header">
+                <span>Step 1: Set Your Baseline</span>
+                <h2>Upload Profile Text</h2>
+                <p>Provide your background text anonymously to activate platform matching matrices.</p>
+            </div>
+
+            <div class="studio-layout">
+                <aside class="studio-sidebar">
+                    <div class="privacy-box">
+                        <div class="privacy-title">🛡️ Privacy Checklist</div>
+                        <p style="font-size: 13px; color: #78350f; margin-bottom: 16px; line-height: 1.4;">To protect your personal data in public testing environments, please remove the following elements before submitting:</p>
+                        <ul class="privacy-list">
+                            <li>Full Name & Phone Number</li>
+                            <li>Exact Home Address & Zip Code</li>
+                            <li>Personal Email Target Links</li>
+                            <li>Private Social Network References</li>
+                        </ul>
+                        <label style="display: flex; gap: 8px; margin-top: 24px; font-size: 13px; font-weight: 700; color: #78350f; cursor: pointer;">
+                            <input type="checkbox" id="anonCheck"> I have anonymized my data
+                        </label>
+                    </div>
+                </aside>
+
+                <section class="studio-contents">
+                    <div class="company-card" style="flex-direction: column; align-items: stretch; padding: 32px; gap: 20px;">
+                        <h4 style="font-size: 18px; color: #0f172a;">Paste Your Resume Text Content</h4>
+                        <textarea class="path-select-dropdown" style="width: 100%; h: 220px; height: 220px; font-family: inherit; font-weight: 500; resize: none; padding: 16px;" placeholder="Paste profile history, skill nodes, and education background text here..."></textarea>
+                        <button class="sidebar-btn active" style="justify-content: center; width: auto; align-self: flex-start; padding: 12px 32px;">
+                            <span>🚀 Process & Initialize</span>
+                        </button>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navLinksMenu = document.getElementById('navLinksMenu');
+        mobileMenuBtn.addEventListener('click', () => navLinksMenu.classList.toggle('mobile-open'));
+    </script>
+</body>
+</html>

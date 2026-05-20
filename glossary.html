@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forward Moves | Glossary Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="disclaimer-bar">
+        <strong>Sample Disclaimer:</strong> "Forward Moves AI is currently in its community-testing phase. To protect your privacy, please remove personal contact information from your resume before uploading."
+    </div>
+
+    <nav>
+        <div class="logo">
+            <a href="index.html">
+                <span class="logo-circle">F.</span> Forward Moves
+            </a>
+        </div>
+        
+        <button class="menu-toggle" id="mobileMenuBtn" aria-label="Toggle navigation menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+
+        <div class="nav-links" id="navLinksMenu">
+            <a href="../index.html">🏠 Home</a>
+            <a href="comparison.html">Comparison</a>
+            <a href="reskilling.html">Reskilling</a>
+            <a href="careers.html">National Careers</a>
+            <a href="scout.html">AI Career Scout</a>
+            <a href="resume.html">Resume Prep</a>
+            <a href="glossary.html" class="active">Glossary</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <main>
+            <section class="hero-banner-section">
+                <img 
+                    src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=2070" 
+                    alt="AI Knowledge Base Database Network Graphic" 
+                    class="hero-banner-bg"
+                >
+                <div class="hero-banner-content">
+                    <span class="hero-banner-tag">AI Vocabulary System</span>
+                    <h2 class="hero-banner-title">Platform <span>Glossary.</span></h2>
+                    <p class="hero-banner-desc">Standard terminology for navigating technical and strategic discussions in the generative AI space.</p>
+                </div>
+            </section>
+
+            <div class="path-filter-container">
+                <div class="path-filter-info">
+                    <h3>🔍 Interactive Concept Search</h3>
+                    <p>Type keywords to instantaneously isolate architectural mechanics or model operations criteria.</p>
+                </div>
+                <input 
+                    type="text" 
+                    id="glossarySearch" 
+                    class="path-select-dropdown" 
+                    placeholder="Search concepts (e.g., RAG, LLM, Agent)..."
+                    style="padding-left: 16px; font-weight: 500;"
+                >
+            </div>
+
+            <div class="portal-header">
+                <span>Core Concepts</span>
+                <h2>Terminology Reference Matrix</h2>
+                <p>Master the foundational language of the automated technical frontier.</p>
+            </div>
+
+            <div class="studio-layout">
+                
+                <aside class="studio-sidebar" style="gap: 16px;">
+                    <div style="margin-bottom: 8px;">
+                        <span style="font-size: 11px; font-weight: 700; uppercase; tracking-width: 0.1em; color: #2563eb; display: block; margin-bottom: 4px;">Verified Repositories</span>
+                        <h3 style="font-size: 18px; font-weight: 800; color: #0f172a;">Industry References</h3>
+                    </div>
+
+                    <a href="https://www.ibm.com/topics/artificial-intelligence/glossary" target="_blank" class="company-card" style="padding: 20px 24px; gap: 14px; width: 100%; border-radius: 16px; justify-content: space-between;">
+                        <div style="display: flex; align-items: center; gap: 12px;">
+                            <span style="font-size: 20px;">📘</span>
+                            <span style="font-size: 14px; font-weight: 700; color: #0f172a;">IBM AI Glossary</span>
+                        </div>
+                        <span class="redirect-arrow">↗</span>
+                    </a>
+
+                    <a href="https://developers.google.com/machine-learning/glossary" target="_blank" class="company-card" style="padding: 20px 24px; gap: 14px; width: 100%; border-radius: 16px; justify-content: space-between;">
+                        <div style="display: flex; align-items: center; gap: 12px;">
+                            <span style="font-size: 20px;">🌐</span>
+                            <span style="font-size: 14px; font-weight: 700; color: #0f172a;">Google ML Glossary</span>
+                        </div>
+                        <span class="redirect-arrow">↗</span>
+                    </a>
+                </aside>
+
+                <section class="studio-contents">
+                    <div id="glossaryGrid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; width: 100%;">
+                        
+                        <div class="company-card" data-term="generative ai" style="flex-direction: column; align-items: start; text-align: left; padding: 28px; gap: 12px;">
+                            <div class="company-title-row" style="width: 100%; justify-content: space-between;">
+                                <h4 style="font-size: 20px;">Generative AI</h4>
+                                <span class="tag-hiring-focus">Cognitive AI</span>
+                            </div>
+                            <p style="font-size: 14px; color: #475569;">AI capable of creating completely fresh text, code, images, synthesis briefs, or data structures by programmatically learning complex underlying statistical weights from massive training datasets.</p>
+                        </div>
+
+                        <div class="company-card" data-term="llm large language model" style="flex-direction: column; align-items: start; text-align: left; padding: 28px; gap: 12px;">
+                            <div class="company-title-row" style="width: 100%; justify-content: space-between;">
+                                <h4 style="font-size: 20px;">LLM</h4>
+                                <span class="tag-hiring-focus">Architecture</span>
+                            </div>
+                            <p style="font-size: 14px; color: #475569;">Large Language Model — the multi-layer transformer-based cognitive neural engine built with billions of floating parameters that handles reasoning, instruction logic parsing, and conversational system outputs.</p>
+                        </div>
+
+                        <div class="company-card" data-term="rag retrieval augmented generation" style="flex-direction: column; align-items: start; text-align: left; padding: 28px; gap: 12px;">
+                            <div class="company-title-row" style="width: 100%; justify-content: space-between;">
+                                <h4 style="font-size: 20px;">RAG</h4>
+                                <span class="tag-hiring-focus">Grounding Layer</span>
+                            </div>
+                            <p style="font-size: 14px; color: #475569;">Retrieval-Augmented Generation. Optimization pattern that programmatically fetches relevant factual blocks from an external verified corpus or enterprise dataset to ground an LLM's response, completely halting hallucinations.</p>
+                        </div>
+
+                        <div class="company-card" data-term="prompting prompt engineering" style="flex-direction: column; align-items: start; text-align: left; padding: 28px; gap: 12px;">
+                            <div class="company-title-row" style="width: 100%; justify-content: space-between;">
+                                <h4 style="font-size: 20px;">Prompting</h4>
+                                <span class="tag-hiring-focus">Interface Logic</span>
+                            </div>
+                            <p style="font-size: 14px; color: #475569;">The structural methodology of crafting contextual parameters, precise system instructions, and structural data constraints to cleanly guide AI outputs toward predictable professional behaviors.</p>
+                        </div>
+
+                        <div class="company-card" data-term="fine tuning model fine tuning" style="flex-direction: column; align-items: start; text-align: left; padding: 28px; gap: 12px;">
+                            <div class="company-title-row" style="width: 100%; justify-content: space-between;">
+                                <h4 style="font-size: 20px;">Fine-Tuning</h4>
+                                <span class="tag-hiring-focus">Optimization</span>
+                            </div>
+                            <p style="font-size: 14px; color: #475569;">The process of updating the weights of an existing pretrained base model by training it on a targeted, specialized dataset to drastically optimize accuracy for a highly specific industry domain track.</p>
+                        </div>
+
+                        <div class="company-card" data-term="embedding dense vector representation" style="flex-direction: column; align-items: start; text-align: left; padding: 28px; gap: 12px;">
+                            <div class="company-title-row" style="width: 100%; justify-content: space-between;">
+                                <h4 style="font-size: 20px;">Embedding</h4>
+                                <span class="tag-hiring-focus">Vector Spaces</span>
+                            </div>
+                            <p style="font-size: 14px; color: #475569;">A dense mathematical vector representation of data (like strings or files) that maps semantic meaning into high-dimensional vector spaces, letting databases run semantic searches based on intent instead of text matches.</p>
+                        </div>
+
+                        <div class="company-card" data-term="token contextual text unit" style="flex-direction: column; align-items: start; text-align: left; padding: 28px; gap: 12px;">
+                            <div class="company-title-row" style="width: 100%; justify-content: space-between;">
+                                <h4 style="font-size: 20px;">Token</h4>
+                                <span class="tag-hiring-focus">Computational Metrics</span>
+                            </div>
+                            <p style="font-size: 14px; color: #475569;">The fundamental unit of data processing inside large text transformers. Represents fragments of strings, averaging roughly 4 characters or 0.75 words in standard English prose compositions.</p>
+                        </div>
+
+                        <div class="company-card" data-term="agent autonomous agent orchestration" style="flex-direction: column; align-items: start; text-align: left; padding: 28px; gap: 12px;">
+                            <div class="company-title-row" style="width: 100%; justify-content: space-between;">
+                                <h4 style="font-size: 20px;">Agent</h4>
+                                <span class="tag-hiring-focus">Automation Architecture</span>
+                            </div>
+                            <p style="font-size: 14px; color: #475569;">An autonomous layer of software powered by an LLM core that can dynamically observe its environment, make execution step plans, call external APIs or tools, and loop until it solves a complex goal from scratch.</p>
+                        </div>
+
+                        <div id="noResults" class="company-card" style="display: none; grid-column: 1 / -1; text-align: center; padding: 40px; color: #64748b; justify-content: center; font-weight: 500;">
+                            No matching terminologies found. Try a different keyword!
+                        </div>
+
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navLinksMenu = document.getElementById('navLinksMenu');
+        const searchBar = document.getElementById('glossarySearch');
+        const termCards = document.querySelectorAll('#glossaryGrid .company-card:not(#noResults)');
+        const noResults = document.getElementById('noResults');
+
+        // Nav Hamburger toggle loop
+        mobileMenuBtn.addEventListener('click', () => {
+            navLinksMenu.classList.toggle('mobile-open');
+        });
+
+        // Instant Real-Time Search Filter Logic Loop
+        searchBar.addEventListener('input', () => {
+            const queryValue = searchBar.value.toLowerCase().trim();
+            let visibleCount = 0;
+
+            termCards.forEach(card => {
+                const searchScope = card.getAttribute('data-term') || '';
+                if (searchScope.includes(queryValue)) {
+                    card.style.setProperty('display', 'flex', 'important');
+                    visibleCount++;
+                } else {
+                    card.style.setProperty('display', 'none', 'important');
+                }
+            });
+
+            if (visibleCount === 0) {
+                noResults.style.setProperty('display', 'flex', 'important');
+            } else {
+                noResults.style.setProperty('display', 'none', 'important');
+            }
+        });
+    </script>
+</body>
+</html>
